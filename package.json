@@ -1,0 +1,8 @@
+{
+  "name": "binman",
+  "version": "0.1.0",
+  "description": "Mike the Bin Man — Voice session logger & feedback recorder",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^28.0.0" }
+}
